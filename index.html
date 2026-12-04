@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+let quizQuestions = [
+  { question: "What is the capital of India?", 
+  answer: "New Delhi" },
+  { question: "Which planet is known as the Red Planet?", 
+  answer: "mars" },
+  { question: "What does HTML stand for?", 
+  answer: "hypertext markup language" },
+  { question: "What is 8 + 7?", 
+  answer: "15" },
+  { question: "what is 100 - 50?", 
+  answer: "50" }
+];
+
+
+function runQuiz() {
+  let score = 0;
+
+  for (let i = 0; i < quizQuestions.length; i++) {
+    let userAns = prompt(quizQuestions[i].question);
+    userAns = userAns.toLowerCase().trim();
+
+    if (userAns === quizQuestions[i].answer) {
+      score++;
+      alert("Correct!");
+    } else {
+      alert("Wrong! The correct answer is " + quizQuestions[i].answer);
+    }
+  }
+
+  alert("Your final score is " + score + " out of " + quizQuestions.length);
+}
+
+runQuiz();
+    </script>
+</body>
+</html>
